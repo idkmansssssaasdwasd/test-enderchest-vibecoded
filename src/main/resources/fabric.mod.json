@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "doubleender",
+  "version": "${version}",
+  "name": "Double Ender Chest",
+  "description": "Ender chests hold 54 slots. Server-side: vanilla clients can join without the mod.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.doubleender.fabric.DoubleEnderMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
